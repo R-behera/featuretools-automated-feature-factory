@@ -1,0 +1,114 @@
+
+        <!doctype html>
+        <html lang="en">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Featuretools Automated Feature Factory</title>
+          <link rel="stylesheet" href="./styles.css">
+        </head>
+        <body class="surface-slate">
+          <div class="page layout-board eyebrow-solid headline-tall modules-2 hero-align-left">
+            <section class="hero">
+              <div class="panel hero-copy">
+                <span class="eyebrow" data-health>Decision Workbench</span>
+                <h1 id="project-title">Featuretools Automated Feature Factory</h1>
+                <p id="project-summary" class="lead">Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries.</p>
+                <ul id="project-tags" class="tag-list">
+                  <li>featuretools</li><li>feature-engineering</li><li>ml</li><li>automation</li>
+                </ul>
+              </div>
+              <div class="panel hero-side">
+                <div class="metric-grid">
+                  <article class='card'><span>Model Lift</span><strong>67%</strong><em>+6.4%</em></article>
+<article class='card'><span>Serving P95</span><strong>189ms</strong><em>-12ms</em></article>
+<article class='card'><span>Data Freshness</span><strong>8h</strong><em>steady</em></article>
+                </div>
+                <div class="mini-grid">
+                  <article class='mini-card'><span>Project Type</span><strong>ML</strong></article><article class='mini-card'><span>Domain</span><strong>Automated Feature Engineering</strong></article><article class='mini-card'><span>Application</span><strong>Decision Workbench</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
+                </div>
+              </div>
+            </section>
+            <section class="app-grid">
+              <article class="panel module js-module span-normal">
+          <div class="module-header">
+            <span>Workbench 01</span>
+            <h2>Candidate Builder</h2>
+            <p>Evaluate a single candidate, item, or entity against the decision logic.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;features&quot;: {
+    &quot;engagement_score&quot;: 141,
+    &quot;tenure_days&quot;: 387,
+    &quot;payment_miss_count&quot;: 3,
+    &quot;segment&quot;: &quot;enterprise&quot;,
+    &quot;priority_flag&quot;: true
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/score" data-input-mode="json">Evaluate Candidate</button>
+          </div>
+          <pre class="js-output">Candidate score and top factors will appear here.</pre>
+        </article>
+<article class="panel module js-module span-normal">
+          <div class="module-header">
+            <span>Workbench 02</span>
+            <h2>Tradeoff Explorer</h2>
+            <p>Compare multiple operating metrics against a baseline to understand the tradeoffs.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;metrics&quot;: {
+    &quot;acquisition&quot;: 84.3,
+    &quot;activation&quot;: 71.5,
+    &quot;retention&quot;: 77.6,
+    &quot;revenue&quot;: 141.1
+  },
+  &quot;baseline&quot;: {
+    &quot;acquisition&quot;: 77.56,
+    &quot;activation&quot;: 65.78,
+    &quot;retention&quot;: 71.39,
+    &quot;revenue&quot;: 129.81
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/analyze" data-input-mode="json">Explore Tradeoffs</button>
+          </div>
+          <pre class="js-output">Tradeoff summary will appear here.</pre>
+        </article>
+<article class="panel module js-module span-wide">
+          <div class="module-header">
+            <span>Workbench 03</span>
+            <h2>Next-Step Planner</h2>
+            <p>Turn the current signals into an implementation-ready next-step recommendation.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;prompt&quot;: &quot;Recommend the next best action for Featuretools Automated Feature Factory.&quot;,
+  &quot;features&quot;: {
+    &quot;engagement_score&quot;: 141,
+    &quot;tenure_days&quot;: 387,
+    &quot;payment_miss_count&quot;: 3,
+    &quot;segment&quot;: &quot;enterprise&quot;,
+    &quot;priority_flag&quot;: true
+  },
+  &quot;metrics&quot;: {
+    &quot;acquisition&quot;: 84.3,
+    &quot;activation&quot;: 71.5,
+    &quot;retention&quot;: 77.6,
+    &quot;revenue&quot;: 141.1
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/recommend" data-input-mode="json">Plan Next Step</button>
+          </div>
+          <pre class="js-output">Recommended actions and rationale will appear here.</pre>
+        </article>
+            </section>
+            <footer class="footer">
+              <span>Automated Feature Engineering • ML • Decision Workbench</span>
+              <span>featuretools-automated-feature-factory</span>
+            </footer>
+          </div>
+          <script id="bootstrap-data" type="application/json">{"project": {"slug": "featuretools-automated-feature-factory", "title": "Featuretools Automated Feature Factory", "project_type": "ml", "domain": "Automated Feature Engineering", "summary": "Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries.", "tags": ["featuretools", "feature-engineering", "ml", "automation"]}, "app_archetype": "workbench", "ui_profile": {"layout": "board", "surface": "slate", "font_stack": "\"Avenir Next\", \"Segoe UI\", sans-serif", "radius": 25, "shadow": 57, "eyebrow_style": "solid", "module_columns": 2, "hero_align": "left", "headline_mode": "tall"}, "app_modules": [{"label": "Workbench 01", "title": "Candidate Builder", "description": "Evaluate a single candidate, item, or entity against the decision logic.", "endpoint": "/score", "input_mode": "json", "cta": "Evaluate Candidate", "prefill": "{\n  \"features\": {\n    \"engagement_score\": 141,\n    \"tenure_days\": 387,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  }\n}", "hint": "Candidate score and top factors will appear here.", "span": "normal"}, {"label": "Workbench 02", "title": "Tradeoff Explorer", "description": "Compare multiple operating metrics against a baseline to understand the tradeoffs.", "endpoint": "/analyze", "input_mode": "json", "cta": "Explore Tradeoffs", "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 84.3,\n    \"activation\": 71.5,\n    \"retention\": 77.6,\n    \"revenue\": 141.1\n  },\n  \"baseline\": {\n    \"acquisition\": 77.56,\n    \"activation\": 65.78,\n    \"retention\": 71.39,\n    \"revenue\": 129.81\n  }\n}", "hint": "Tradeoff summary will appear here.", "span": "normal"}, {"label": "Workbench 03", "title": "Next-Step Planner", "description": "Turn the current signals into an implementation-ready next-step recommendation.", "endpoint": "/recommend", "input_mode": "json", "cta": "Plan Next Step", "prefill": "{\n  \"prompt\": \"Recommend the next best action for Featuretools Automated Feature Factory.\",\n  \"features\": {\n    \"engagement_score\": 141,\n    \"tenure_days\": 387,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  },\n  \"metrics\": {\n    \"acquisition\": 84.3,\n    \"activation\": 71.5,\n    \"retention\": 77.6,\n    \"revenue\": 141.1\n  }\n}", "hint": "Recommended actions and rationale will appear here.", "span": "wide"}], "sample_features": {"engagement_score": 141, "tenure_days": 387, "payment_miss_count": 3, "segment": "enterprise", "priority_flag": true}, "sample_metrics": {"acquisition": 84.3, "activation": 71.5, "retention": 77.6, "revenue": 141.1}, "knowledge_base": ["Featuretools Automated Feature Factory is positioned as a Automated Feature Engineering starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.", "The primary value proposition is: Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries.", "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.", "Typical stakeholders include analytics, operations, product, and leadership teams working on featuretools, feature-engineering, ml, automation.", "Source paper: Deep Feature Synthesis: Towards Automating Data Science Endeavors", "Official repo: https://github.com/alteryx/featuretools", "Production differentiation focus: Turn upstream automated feature engineering capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."], "dashboard_metrics": [{"label": "Model Lift", "value": "67%", "delta": "+6.4%"}, {"label": "Serving P95", "value": "189ms", "delta": "-12ms"}, {"label": "Data Freshness", "value": "8h", "delta": "steady"}]}</script>
+          <script src="./app.js"></script>
+        </body>
+        </html>

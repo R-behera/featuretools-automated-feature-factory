@@ -1,0 +1,15 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "featuretools-automated-feature-factory"
+version = "0.1.0"
+description = "Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,117 @@
+{
+  "slug": "featuretools-automated-feature-factory",
+  "title": "Featuretools Automated Feature Factory",
+  "project_type": "ml",
+  "domain": "Automated Feature Engineering",
+  "summary": "Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries.",
+  "tags": [
+    "featuretools",
+    "feature-engineering",
+    "ml",
+    "automation"
+  ],
+  "accent": "#2ca1c8",
+  "secondary_accent": "#7b2ca9",
+  "dashboard_metrics": [
+    {
+      "label": "Model Lift",
+      "value": "67%",
+      "delta": "+6.4%"
+    },
+    {
+      "label": "Serving P95",
+      "value": "189ms",
+      "delta": "-12ms"
+    },
+    {
+      "label": "Data Freshness",
+      "value": "8h",
+      "delta": "steady"
+    }
+  ],
+  "sample_features": {
+    "engagement_score": 141,
+    "tenure_days": 387,
+    "payment_miss_count": 3,
+    "segment": "enterprise",
+    "priority_flag": true
+  },
+  "sample_metrics": {
+    "acquisition": 84.3,
+    "activation": 71.5,
+    "retention": 77.6,
+    "revenue": 141.1
+  },
+  "knowledge_base": [
+    "Featuretools Automated Feature Factory is positioned as a Automated Feature Engineering starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.",
+    "The primary value proposition is: Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries.",
+    "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
+    "Typical stakeholders include analytics, operations, product, and leadership teams working on featuretools, feature-engineering, ml, automation.",
+    "Source paper: Deep Feature Synthesis: Towards Automating Data Science Endeavors",
+    "Official repo: https://github.com/alteryx/featuretools",
+    "Production differentiation focus: Turn upstream automated feature engineering capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
+  ],
+  "research_key": "featuretools-automated-feature-factory",
+  "research_score": 9.72,
+  "paper_title": "Deep Feature Synthesis: Towards Automating Data Science Endeavors",
+  "paper_url": "https://dai.lids.mit.edu/wp-content/uploads/2018/04/DSAA_DSM_2015.pdf",
+  "repo_url": "https://github.com/alteryx/featuretools",
+  "repo_org": "alteryx",
+  "why_high_score": [
+    "Official or primary upstream repo with 7629 GitHub stars.",
+    "Active maintenance signal with recent push at 2026-02-03T18:19:45Z.",
+    "An open source python library for automated feature engineering"
+  ],
+  "differentiation_hooks": [
+    "Turn upstream automated feature engineering capabilities into a production-style application with operations-facing workflows.",
+    "Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.",
+    "Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
+  ],
+  "app_archetype": "workbench",
+  "ui_profile": {
+    "layout": "board",
+    "surface": "slate",
+    "font_stack": "\"Avenir Next\", \"Segoe UI\", sans-serif",
+    "radius": 25,
+    "shadow": 57,
+    "eyebrow_style": "solid",
+    "module_columns": 2,
+    "hero_align": "left",
+    "headline_mode": "tall"
+  },
+  "app_modules": [
+    {
+      "label": "Workbench 01",
+      "title": "Candidate Builder",
+      "description": "Evaluate a single candidate, item, or entity against the decision logic.",
+      "endpoint": "/score",
+      "input_mode": "json",
+      "cta": "Evaluate Candidate",
+      "prefill": "{\n  \"features\": {\n    \"engagement_score\": 141,\n    \"tenure_days\": 387,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  }\n}",
+      "hint": "Candidate score and top factors will appear here.",
+      "span": "normal"
+    },
+    {
+      "label": "Workbench 02",
+      "title": "Tradeoff Explorer",
+      "description": "Compare multiple operating metrics against a baseline to understand the tradeoffs.",
+      "endpoint": "/analyze",
+      "input_mode": "json",
+      "cta": "Explore Tradeoffs",
+      "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 84.3,\n    \"activation\": 71.5,\n    \"retention\": 77.6,\n    \"revenue\": 141.1\n  },\n  \"baseline\": {\n    \"acquisition\": 77.56,\n    \"activation\": 65.78,\n    \"retention\": 71.39,\n    \"revenue\": 129.81\n  }\n}",
+      "hint": "Tradeoff summary will appear here.",
+      "span": "normal"
+    },
+    {
+      "label": "Workbench 03",
+      "title": "Next-Step Planner",
+      "description": "Turn the current signals into an implementation-ready next-step recommendation.",
+      "endpoint": "/recommend",
+      "input_mode": "json",
+      "cta": "Plan Next Step",
+      "prefill": "{\n  \"prompt\": \"Recommend the next best action for Featuretools Automated Feature Factory.\",\n  \"features\": {\n    \"engagement_score\": 141,\n    \"tenure_days\": 387,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  },\n  \"metrics\": {\n    \"acquisition\": 84.3,\n    \"activation\": 71.5,\n    \"retention\": 77.6,\n    \"revenue\": 141.1\n  }\n}",
+      "hint": "Recommended actions and rationale will appear here.",
+      "span": "wide"
+    }
+  ]
+}
