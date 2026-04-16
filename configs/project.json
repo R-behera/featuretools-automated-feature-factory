@@ -1,73 +1,54 @@
 {
   "slug": "featuretools-automated-feature-factory",
-  "title": "Featuretools Automated Feature Factory",
+  "title": "Lending Feature Engineering Factory",
   "project_type": "ml",
-  "domain": "Automated Feature Engineering",
-  "summary": "Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries.",
+  "domain": "Lending ML Platform",
+  "summary": "Automate feature creation from applications, transactions, and bureau signals for faster risk model iteration in lending.",
   "tags": [
-    "featuretools",
+    "lending",
     "feature-engineering",
-    "ml",
-    "automation"
+    "credit-risk",
+    "ml-platform"
   ],
   "accent": "#2ca1c8",
   "secondary_accent": "#7b2ca9",
   "dashboard_metrics": [
     {
+      "label": "Feature Cycle",
+      "value": "5.3h",
+      "delta": "-2.2h"
+    },
+    {
       "label": "Model Lift",
-      "value": "67%",
-      "delta": "+6.4%"
+      "value": "11%",
+      "delta": "+3.4%"
     },
     {
-      "label": "Serving P95",
-      "value": "189ms",
-      "delta": "-12ms"
-    },
-    {
-      "label": "Data Freshness",
-      "value": "8h",
-      "delta": "steady"
+      "label": "Lineage Coverage",
+      "value": "94%",
+      "delta": "+5.0%"
     }
   ],
   "sample_features": {
-    "engagement_score": 141,
-    "tenure_days": 387,
-    "payment_miss_count": 3,
-    "segment": "enterprise",
-    "priority_flag": true
+    "application_tables": 6,
+    "transaction_history_months": 24,
+    "bureau_sources": 3,
+    "feature_lineage_required": true,
+    "segment": "thin_file"
   },
   "sample_metrics": {
-    "acquisition": 84.3,
-    "activation": 71.5,
-    "retention": 77.6,
-    "revenue": 141.1
+    "feature_generation_hours": 5.3,
+    "model_lift": 0.11,
+    "lineage_coverage": 0.94,
+    "iteration_cycle_days": 9.0
   },
   "knowledge_base": [
-    "Featuretools Automated Feature Factory is positioned as a Automated Feature Engineering starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.",
-    "The primary value proposition is: Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries.",
-    "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
-    "Typical stakeholders include analytics, operations, product, and leadership teams working on featuretools, feature-engineering, ml, automation.",
-    "Source paper: Deep Feature Synthesis: Towards Automating Data Science Endeavors",
-    "Official repo: https://github.com/alteryx/featuretools",
-    "Production differentiation focus: Turn upstream automated feature engineering capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
+    "User: credit risk teams iterating on lending models.",
+    "Primary pain: building and governing lending features is repetitive and slow.",
+    "Decision output: approve new feature sets for challenger models.",
+    "Business impact: faster modeling cycles and better risk discrimination."
   ],
-  "research_key": "featuretools-automated-feature-factory",
-  "research_score": 9.72,
-  "paper_title": "Deep Feature Synthesis: Towards Automating Data Science Endeavors",
-  "paper_url": "https://dai.lids.mit.edu/wp-content/uploads/2018/04/DSAA_DSM_2015.pdf",
-  "repo_url": "https://github.com/alteryx/featuretools",
-  "repo_org": "alteryx",
-  "why_high_score": [
-    "Official or primary upstream repo with 7629 GitHub stars.",
-    "Active maintenance signal with recent push at 2026-02-03T18:19:45Z.",
-    "An open source python library for automated feature engineering"
-  ],
-  "differentiation_hooks": [
-    "Turn upstream automated feature engineering capabilities into a production-style application with operations-facing workflows.",
-    "Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.",
-    "Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
-  ],
-  "app_archetype": "workbench",
+  "app_archetype": "watchtower",
   "ui_profile": {
     "layout": "board",
     "surface": "slate",
@@ -81,37 +62,37 @@
   },
   "app_modules": [
     {
-      "label": "Workbench 01",
-      "title": "Candidate Builder",
-      "description": "Evaluate a single candidate, item, or entity against the decision logic.",
+      "label": "Lending 01",
+      "title": "Feature Pack Score",
+      "description": "Score a proposed feature pack for lending model readiness.",
       "endpoint": "/score",
       "input_mode": "json",
-      "cta": "Evaluate Candidate",
-      "prefill": "{\n  \"features\": {\n    \"engagement_score\": 141,\n    \"tenure_days\": 387,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  }\n}",
-      "hint": "Candidate score and top factors will appear here.",
+      "cta": "Score Pack",
+      "prefill": "{\n  \"features\": {\n    \"application_tables\": 6,\n    \"transaction_history_months\": 24,\n    \"bureau_sources\": 3,\n    \"segment\": \"thin_file\"\n  }\n}",
+      "hint": "Feature pack score appears here.",
       "span": "normal"
     },
     {
-      "label": "Workbench 02",
-      "title": "Tradeoff Explorer",
-      "description": "Compare multiple operating metrics against a baseline to understand the tradeoffs.",
+      "label": "Lending 02",
+      "title": "Iteration Delta Review",
+      "description": "Compare the new feature pack against the previous lending baseline.",
       "endpoint": "/analyze",
       "input_mode": "json",
-      "cta": "Explore Tradeoffs",
-      "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 84.3,\n    \"activation\": 71.5,\n    \"retention\": 77.6,\n    \"revenue\": 141.1\n  },\n  \"baseline\": {\n    \"acquisition\": 77.56,\n    \"activation\": 65.78,\n    \"retention\": 71.39,\n    \"revenue\": 129.81\n  }\n}",
-      "hint": "Tradeoff summary will appear here.",
-      "span": "normal"
+      "cta": "Review Lift",
+      "prefill": "{\n  \"metrics\": {\n    \"feature_generation_hours\": 5.3,\n    \"model_lift\": 11.0,\n    \"lineage_coverage\": 94.0\n  },\n  \"baseline\": {\n    \"feature_generation_hours\": 7.5,\n    \"model_lift\": 7.6,\n    \"lineage_coverage\": 89.0\n  }\n}",
+      "hint": "Iteration delta appears here.",
+      "span": "wide"
     },
     {
-      "label": "Workbench 03",
-      "title": "Next-Step Planner",
-      "description": "Turn the current signals into an implementation-ready next-step recommendation.",
+      "label": "Lending 03",
+      "title": "Challenger Memo",
+      "description": "Draft the note for approving the next lending model challenger feature set.",
       "endpoint": "/recommend",
       "input_mode": "json",
-      "cta": "Plan Next Step",
-      "prefill": "{\n  \"prompt\": \"Recommend the next best action for Featuretools Automated Feature Factory.\",\n  \"features\": {\n    \"engagement_score\": 141,\n    \"tenure_days\": 387,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  },\n  \"metrics\": {\n    \"acquisition\": 84.3,\n    \"activation\": 71.5,\n    \"retention\": 77.6,\n    \"revenue\": 141.1\n  }\n}",
-      "hint": "Recommended actions and rationale will appear here.",
-      "span": "wide"
+      "cta": "Draft Memo",
+      "prefill": "{\n  \"prompt\": \"Write the challenger feature approval memo for a thin-file lending segment.\",\n  \"features\": {\n    \"segment\": \"thin_file\",\n    \"bureau_sources\": 3\n  },\n  \"metrics\": {\n    \"model_lift\": 0.11,\n    \"lineage_coverage\": 0.94\n  }\n}",
+      "hint": "Challenger memo appears here.",
+      "span": "normal"
     }
   ]
 }

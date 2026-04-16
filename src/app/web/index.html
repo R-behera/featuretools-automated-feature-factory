@@ -4,111 +4,103 @@
         <head>
           <meta charset="utf-8">
           <meta name="viewport" content="width=device-width, initial-scale=1">
-          <title>Featuretools Automated Feature Factory</title>
+          <title>Lending Feature Engineering Factory</title>
           <link rel="stylesheet" href="./styles.css">
         </head>
         <body class="surface-slate">
           <div class="page layout-board eyebrow-solid headline-tall modules-2 hero-align-left">
             <section class="hero">
               <div class="panel hero-copy">
-                <span class="eyebrow" data-health>Decision Workbench</span>
-                <h1 id="project-title">Featuretools Automated Feature Factory</h1>
-                <p id="project-summary" class="lead">Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries.</p>
+                <span class="eyebrow" data-health>Signal Watchtower</span>
+                <h1 id="project-title">Lending Feature Engineering Factory</h1>
+                <p id="project-summary" class="lead">Automate feature creation from applications, transactions, and bureau signals for faster risk model iteration in lending.</p>
                 <ul id="project-tags" class="tag-list">
-                  <li>featuretools</li><li>feature-engineering</li><li>ml</li><li>automation</li>
+                  <li>lending</li><li>feature-engineering</li><li>credit-risk</li><li>ml-platform</li>
                 </ul>
               </div>
               <div class="panel hero-side">
                 <div class="metric-grid">
-                  <article class='card'><span>Model Lift</span><strong>67%</strong><em>+6.4%</em></article>
-<article class='card'><span>Serving P95</span><strong>189ms</strong><em>-12ms</em></article>
-<article class='card'><span>Data Freshness</span><strong>8h</strong><em>steady</em></article>
+                  <article class='card'><span>Feature Cycle</span><strong>5.3h</strong><em>-2.2h</em></article>
+<article class='card'><span>Model Lift</span><strong>11%</strong><em>+3.4%</em></article>
+<article class='card'><span>Lineage Coverage</span><strong>94%</strong><em>+5.0%</em></article>
                 </div>
                 <div class="mini-grid">
-                  <article class='mini-card'><span>Project Type</span><strong>ML</strong></article><article class='mini-card'><span>Domain</span><strong>Automated Feature Engineering</strong></article><article class='mini-card'><span>Application</span><strong>Decision Workbench</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
+                  <article class='mini-card'><span>Project Type</span><strong>ML</strong></article><article class='mini-card'><span>Domain</span><strong>Lending ML Platform</strong></article><article class='mini-card'><span>Application</span><strong>Signal Watchtower</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
                 </div>
               </div>
             </section>
             <section class="app-grid">
               <article class="panel module js-module span-normal">
           <div class="module-header">
-            <span>Workbench 01</span>
-            <h2>Candidate Builder</h2>
-            <p>Evaluate a single candidate, item, or entity against the decision logic.</p>
+            <span>Lending 01</span>
+            <h2>Feature Pack Score</h2>
+            <p>Score a proposed feature pack for lending model readiness.</p>
           </div>
           <textarea class="js-input">{
   &quot;features&quot;: {
-    &quot;engagement_score&quot;: 141,
-    &quot;tenure_days&quot;: 387,
-    &quot;payment_miss_count&quot;: 3,
-    &quot;segment&quot;: &quot;enterprise&quot;,
-    &quot;priority_flag&quot;: true
+    &quot;application_tables&quot;: 6,
+    &quot;transaction_history_months&quot;: 24,
+    &quot;bureau_sources&quot;: 3,
+    &quot;segment&quot;: &quot;thin_file&quot;
   }
 }</textarea>
           <div class="button-row">
-            <button class="js-run" data-endpoint="/score" data-input-mode="json">Evaluate Candidate</button>
+            <button class="js-run" data-endpoint="/score" data-input-mode="json">Score Pack</button>
           </div>
-          <pre class="js-output">Candidate score and top factors will appear here.</pre>
-        </article>
-<article class="panel module js-module span-normal">
-          <div class="module-header">
-            <span>Workbench 02</span>
-            <h2>Tradeoff Explorer</h2>
-            <p>Compare multiple operating metrics against a baseline to understand the tradeoffs.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;metrics&quot;: {
-    &quot;acquisition&quot;: 84.3,
-    &quot;activation&quot;: 71.5,
-    &quot;retention&quot;: 77.6,
-    &quot;revenue&quot;: 141.1
-  },
-  &quot;baseline&quot;: {
-    &quot;acquisition&quot;: 77.56,
-    &quot;activation&quot;: 65.78,
-    &quot;retention&quot;: 71.39,
-    &quot;revenue&quot;: 129.81
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/analyze" data-input-mode="json">Explore Tradeoffs</button>
-          </div>
-          <pre class="js-output">Tradeoff summary will appear here.</pre>
+          <pre class="js-output">Feature pack score appears here.</pre>
         </article>
 <article class="panel module js-module span-wide">
           <div class="module-header">
-            <span>Workbench 03</span>
-            <h2>Next-Step Planner</h2>
-            <p>Turn the current signals into an implementation-ready next-step recommendation.</p>
+            <span>Lending 02</span>
+            <h2>Iteration Delta Review</h2>
+            <p>Compare the new feature pack against the previous lending baseline.</p>
           </div>
           <textarea class="js-input">{
-  &quot;prompt&quot;: &quot;Recommend the next best action for Featuretools Automated Feature Factory.&quot;,
-  &quot;features&quot;: {
-    &quot;engagement_score&quot;: 141,
-    &quot;tenure_days&quot;: 387,
-    &quot;payment_miss_count&quot;: 3,
-    &quot;segment&quot;: &quot;enterprise&quot;,
-    &quot;priority_flag&quot;: true
-  },
   &quot;metrics&quot;: {
-    &quot;acquisition&quot;: 84.3,
-    &quot;activation&quot;: 71.5,
-    &quot;retention&quot;: 77.6,
-    &quot;revenue&quot;: 141.1
+    &quot;feature_generation_hours&quot;: 5.3,
+    &quot;model_lift&quot;: 11.0,
+    &quot;lineage_coverage&quot;: 94.0
+  },
+  &quot;baseline&quot;: {
+    &quot;feature_generation_hours&quot;: 7.5,
+    &quot;model_lift&quot;: 7.6,
+    &quot;lineage_coverage&quot;: 89.0
   }
 }</textarea>
           <div class="button-row">
-            <button class="js-run" data-endpoint="/recommend" data-input-mode="json">Plan Next Step</button>
+            <button class="js-run" data-endpoint="/analyze" data-input-mode="json">Review Lift</button>
           </div>
-          <pre class="js-output">Recommended actions and rationale will appear here.</pre>
+          <pre class="js-output">Iteration delta appears here.</pre>
+        </article>
+<article class="panel module js-module span-normal">
+          <div class="module-header">
+            <span>Lending 03</span>
+            <h2>Challenger Memo</h2>
+            <p>Draft the note for approving the next lending model challenger feature set.</p>
+          </div>
+          <textarea class="js-input">{
+  &quot;prompt&quot;: &quot;Write the challenger feature approval memo for a thin-file lending segment.&quot;,
+  &quot;features&quot;: {
+    &quot;segment&quot;: &quot;thin_file&quot;,
+    &quot;bureau_sources&quot;: 3
+  },
+  &quot;metrics&quot;: {
+    &quot;model_lift&quot;: 0.11,
+    &quot;lineage_coverage&quot;: 0.94
+  }
+}</textarea>
+          <div class="button-row">
+            <button class="js-run" data-endpoint="/recommend" data-input-mode="json">Draft Memo</button>
+          </div>
+          <pre class="js-output">Challenger memo appears here.</pre>
         </article>
             </section>
             <footer class="footer">
-              <span>Automated Feature Engineering • ML • Decision Workbench</span>
+              <span>Lending ML Platform • ML • Signal Watchtower</span>
               <span>featuretools-automated-feature-factory</span>
             </footer>
           </div>
-          <script id="bootstrap-data" type="application/json">{"project": {"slug": "featuretools-automated-feature-factory", "title": "Featuretools Automated Feature Factory", "project_type": "ml", "domain": "Automated Feature Engineering", "summary": "Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries.", "tags": ["featuretools", "feature-engineering", "ml", "automation"]}, "app_archetype": "workbench", "ui_profile": {"layout": "board", "surface": "slate", "font_stack": "\"Avenir Next\", \"Segoe UI\", sans-serif", "radius": 25, "shadow": 57, "eyebrow_style": "solid", "module_columns": 2, "hero_align": "left", "headline_mode": "tall"}, "app_modules": [{"label": "Workbench 01", "title": "Candidate Builder", "description": "Evaluate a single candidate, item, or entity against the decision logic.", "endpoint": "/score", "input_mode": "json", "cta": "Evaluate Candidate", "prefill": "{\n  \"features\": {\n    \"engagement_score\": 141,\n    \"tenure_days\": 387,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  }\n}", "hint": "Candidate score and top factors will appear here.", "span": "normal"}, {"label": "Workbench 02", "title": "Tradeoff Explorer", "description": "Compare multiple operating metrics against a baseline to understand the tradeoffs.", "endpoint": "/analyze", "input_mode": "json", "cta": "Explore Tradeoffs", "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 84.3,\n    \"activation\": 71.5,\n    \"retention\": 77.6,\n    \"revenue\": 141.1\n  },\n  \"baseline\": {\n    \"acquisition\": 77.56,\n    \"activation\": 65.78,\n    \"retention\": 71.39,\n    \"revenue\": 129.81\n  }\n}", "hint": "Tradeoff summary will appear here.", "span": "normal"}, {"label": "Workbench 03", "title": "Next-Step Planner", "description": "Turn the current signals into an implementation-ready next-step recommendation.", "endpoint": "/recommend", "input_mode": "json", "cta": "Plan Next Step", "prefill": "{\n  \"prompt\": \"Recommend the next best action for Featuretools Automated Feature Factory.\",\n  \"features\": {\n    \"engagement_score\": 141,\n    \"tenure_days\": 387,\n    \"payment_miss_count\": 3,\n    \"segment\": \"enterprise\",\n    \"priority_flag\": true\n  },\n  \"metrics\": {\n    \"acquisition\": 84.3,\n    \"activation\": 71.5,\n    \"retention\": 77.6,\n    \"revenue\": 141.1\n  }\n}", "hint": "Recommended actions and rationale will appear here.", "span": "wide"}], "sample_features": {"engagement_score": 141, "tenure_days": 387, "payment_miss_count": 3, "segment": "enterprise", "priority_flag": true}, "sample_metrics": {"acquisition": 84.3, "activation": 71.5, "retention": 77.6, "revenue": 141.1}, "knowledge_base": ["Featuretools Automated Feature Factory is positioned as a Automated Feature Engineering starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.", "The primary value proposition is: Turn automated feature engineering into a feature factory with lineage, generation previews, and model-impact summaries.", "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.", "Typical stakeholders include analytics, operations, product, and leadership teams working on featuretools, feature-engineering, ml, automation.", "Source paper: Deep Feature Synthesis: Towards Automating Data Science Endeavors", "Official repo: https://github.com/alteryx/featuretools", "Production differentiation focus: Turn upstream automated feature engineering capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."], "dashboard_metrics": [{"label": "Model Lift", "value": "67%", "delta": "+6.4%"}, {"label": "Serving P95", "value": "189ms", "delta": "-12ms"}, {"label": "Data Freshness", "value": "8h", "delta": "steady"}]}</script>
+          <script id="bootstrap-data" type="application/json">{"project": {"slug": "featuretools-automated-feature-factory", "title": "Lending Feature Engineering Factory", "project_type": "ml", "domain": "Lending ML Platform", "summary": "Automate feature creation from applications, transactions, and bureau signals for faster risk model iteration in lending.", "tags": ["lending", "feature-engineering", "credit-risk", "ml-platform"]}, "app_archetype": "watchtower", "ui_profile": {"layout": "board", "surface": "slate", "font_stack": "\"Avenir Next\", \"Segoe UI\", sans-serif", "radius": 25, "shadow": 57, "eyebrow_style": "solid", "module_columns": 2, "hero_align": "left", "headline_mode": "tall"}, "app_modules": [{"label": "Lending 01", "title": "Feature Pack Score", "description": "Score a proposed feature pack for lending model readiness.", "endpoint": "/score", "input_mode": "json", "cta": "Score Pack", "prefill": "{\n  \"features\": {\n    \"application_tables\": 6,\n    \"transaction_history_months\": 24,\n    \"bureau_sources\": 3,\n    \"segment\": \"thin_file\"\n  }\n}", "hint": "Feature pack score appears here.", "span": "normal"}, {"label": "Lending 02", "title": "Iteration Delta Review", "description": "Compare the new feature pack against the previous lending baseline.", "endpoint": "/analyze", "input_mode": "json", "cta": "Review Lift", "prefill": "{\n  \"metrics\": {\n    \"feature_generation_hours\": 5.3,\n    \"model_lift\": 11.0,\n    \"lineage_coverage\": 94.0\n  },\n  \"baseline\": {\n    \"feature_generation_hours\": 7.5,\n    \"model_lift\": 7.6,\n    \"lineage_coverage\": 89.0\n  }\n}", "hint": "Iteration delta appears here.", "span": "wide"}, {"label": "Lending 03", "title": "Challenger Memo", "description": "Draft the note for approving the next lending model challenger feature set.", "endpoint": "/recommend", "input_mode": "json", "cta": "Draft Memo", "prefill": "{\n  \"prompt\": \"Write the challenger feature approval memo for a thin-file lending segment.\",\n  \"features\": {\n    \"segment\": \"thin_file\",\n    \"bureau_sources\": 3\n  },\n  \"metrics\": {\n    \"model_lift\": 0.11,\n    \"lineage_coverage\": 0.94\n  }\n}", "hint": "Challenger memo appears here.", "span": "normal"}], "sample_features": {"application_tables": 6, "transaction_history_months": 24, "bureau_sources": 3, "feature_lineage_required": true, "segment": "thin_file"}, "sample_metrics": {"feature_generation_hours": 5.3, "model_lift": 0.11, "lineage_coverage": 0.94, "iteration_cycle_days": 9.0}, "knowledge_base": ["User: credit risk teams iterating on lending models.", "Primary pain: building and governing lending features is repetitive and slow.", "Decision output: approve new feature sets for challenger models.", "Business impact: faster modeling cycles and better risk discrimination."], "dashboard_metrics": [{"label": "Feature Cycle", "value": "5.3h", "delta": "-2.2h"}, {"label": "Model Lift", "value": "11%", "delta": "+3.4%"}, {"label": "Lineage Coverage", "value": "94%", "delta": "+5.0%"}]}</script>
           <script src="./app.js"></script>
         </body>
         </html>

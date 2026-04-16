@@ -1,19 +1,16 @@
-Today I shipped **Featuretools Automated Feature Factory**, a research-backed Automated Feature Engineering project inspired by **Deep Feature Synthesis: Towards Automating Data Science Endeavors**.
+Shipped **Lending Feature Engineering Factory** today.
 
-        What I changed from the base research or repo:
-        1. Turn upstream automated feature engineering capabilities into a production-style application with operations-facing workflows.
-2. Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.
-3. Connect model behavior to concrete business decisions so the project is easier to evaluate and present.
+This one is built around a real workflow for **Credit risk modelers and ML platform teams**.
 
-I also reviewed the upstream repo and focused on gaps like: No obvious tests directory or test files detected.
+Problem:
+Feature creation for lending models is slow, repetitive, and difficult to govern across application and transaction data.
 
-        Why it matters:
-        - easier to demo
-        - easier to operate
-        - easier to explain to product, analytics, and engineering teams
+What it helps decide:
+Produce candidate features faster without losing lineage or model explainability.
 
-        Repo: https://github.com/R-behera/featuretools-automated-feature-factory
-        Paper: https://dai.lids.mit.edu/wp-content/uploads/2018/04/DSAA_DSM_2015.pdf
-        Screenshot: demo/screenshot.png
+Why that matters:
+Shorten model iteration time and improve risk model lift.
 
-        #featuretools #featureengineering #ml #automation #AI #MachineLearning #LLM #DataScience
+Repo: https://github.com/R-behera/featuretools-automated-feature-factory
+
+#lending #featureengineering #creditrisk #mlplatform #AI #MachineLearning #DataScience

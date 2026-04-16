@@ -1,32 +1,16 @@
-# Innovation memo: Featuretools Automated Feature Factory
+# Innovation memo
 
-        ## Research anchor
+## Real-world reframing
 
-        - Paper: Deep Feature Synthesis: Towards Automating Data Science Endeavors
-        - Score: 9.72/10
-        - Official repo: https://github.com/alteryx/featuretools
+The original repo shape was technically strong but too framework-first. This refactor repositions the project around a concrete user and decision:
 
-        ## What this project does differently
+- User: Credit risk modelers and ML platform teams
+- Problem: Feature creation for lending models is slow, repetitive, and difficult to govern across application and transaction data.
+- Decision: Produce candidate features faster without losing lineage or model explainability.
+- KPI target: Shorten model iteration time and improve risk model lift.
 
-        - Turn upstream automated feature engineering capabilities into a production-style application with operations-facing workflows.
-- Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.
-- Connect model behavior to concrete business decisions so the project is easier to evaluate and present.
+## What changed
 
-        ## What the upstream code showed
-
-        - No obvious tests directory or test files detected.
-- No container packaging signal detected, which makes demos and deployment less portable.
-- Mixed filename conventions detected: PascalCase, snake_case.
-- Open maintenance markers detected: TODO in 15 file(s).
-
-        ## Why the difference matters
-
-        - It makes the original idea easier to explain to operators, hiring managers, and stakeholders.
-        - It moves the work from a research or notebook framing into a product and deployment framing.
-        - It produces stronger portfolio evidence because the system includes UI, docs, API behavior, screenshots, and clear business outcomes.
-
-        ## Easier production path
-
-        - Keep the first version lightweight and easy to run locally.
-        - Preserve a visible API surface, health endpoint, and operator workflow.
-        - Package evaluation, screenshots, and runbooks alongside the model or LLM logic.
+- Reframed the title, summary, and domain around a real team and workflow
+- Rewrote the UI copy and demo flow to support a real operational action
+- Rewrote docs and social collateral to emphasize business value over tooling
