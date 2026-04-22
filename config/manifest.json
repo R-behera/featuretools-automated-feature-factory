@@ -1,0 +1,89 @@
+{
+  "slug": "featuretools-automated-feature-factory",
+  "title": "Lending Feature Engineering Factory",
+  "summary": "![Demo Screenshot](demo/screenshot.png)",
+  "domain": "ML platform engineering",
+  "audience": "ML platform lead",
+  "promise": "Bring platform capabilities closer to a real operating model with governance and visibility.",
+  "hero": [
+    "Production-grade app scaffold with API, CI, tests, Docker, and GitHub Pages landing.",
+    "3D landing surface designed for GitHub Pages and recruiter-friendly storytelling.",
+    "App backend structured for local or container deployment without changing the product narrative."
+  ],
+  "kpis": [
+    {
+      "label": "Workflow clarity",
+      "value": "83%",
+      "note": "Operator actions mapped to product stages"
+    },
+    {
+      "label": "Deployment posture",
+      "value": "API + Docker",
+      "note": "Local and containerized startup paths"
+    },
+    {
+      "label": "Presentation layer",
+      "value": "3D Pages ready",
+      "note": "Static GitHub landing page included"
+    }
+  ],
+  "stages": [
+    "ingest",
+    "validate",
+    "analyze",
+    "decide",
+    "monitor"
+  ],
+  "cards": [
+    {
+      "title": "Operator cockpit",
+      "body": "One-screen surface for the ML platform lead to understand what matters first."
+    },
+    {
+      "title": "API contract",
+      "body": "Structured endpoints for health, manifest, readiness, and showcase data."
+    },
+    {
+      "title": "Deployment path",
+      "body": "Repository includes Docker, Compose, CI workflow, and a Pages-ready landing surface."
+    }
+  ],
+  "scene": "glass-atlas",
+  "theme": {
+    "bg": "#10070a",
+    "surface": "#1b1116",
+    "ink": "#fff2ec",
+    "muted": "#c7a49b",
+    "accent": "#ff8b61",
+    "accent2": "#ffd166"
+  },
+  "pages_url": "https://r-behera.github.io/featuretools-automated-feature-factory/",
+  "api_examples": {
+    "health": {
+      "status": "ok",
+      "project": "featuretools-automated-feature-factory"
+    },
+    "readiness": {
+      "api": "ready",
+      "landing_page": "docs/index.html",
+      "container": "Dockerfile present"
+    },
+    "signals": [
+      {
+        "name": "Decision coverage",
+        "status": "strong",
+        "detail": "App and landing narrative aligned"
+      },
+      {
+        "name": "Operator context",
+        "status": "strong",
+        "detail": "Primary user anchored as ML platform lead"
+      },
+      {
+        "name": "Delivery path",
+        "status": "ready",
+        "detail": "Pages + containerized app scaffold generated"
+      }
+    ]
+  }
+}

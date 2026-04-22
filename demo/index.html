@@ -1,106 +1,37 @@
-
-        <!doctype html>
-        <html lang="en">
-        <head>
-          <meta charset="utf-8">
-          <meta name="viewport" content="width=device-width, initial-scale=1">
-          <title>Lending Feature Engineering Factory</title>
-          <link rel="stylesheet" href="./styles.css">
-        </head>
-        <body class="surface-slate">
-          <div class="page layout-board eyebrow-solid headline-tall modules-2 hero-align-left">
-            <section class="hero">
-              <div class="panel hero-copy">
-                <span class="eyebrow" data-health>Signal Watchtower</span>
-                <h1 id="project-title">Lending Feature Engineering Factory</h1>
-                <p id="project-summary" class="lead">Automate feature creation from applications, transactions, and bureau signals for faster risk model iteration in lending.</p>
-                <ul id="project-tags" class="tag-list">
-                  <li>lending</li><li>feature-engineering</li><li>credit-risk</li><li>ml-platform</li>
-                </ul>
-              </div>
-              <div class="panel hero-side">
-                <div class="metric-grid">
-                  <article class='card'><span>Feature Cycle</span><strong>5.3h</strong><em>-2.2h</em></article>
-<article class='card'><span>Model Lift</span><strong>11%</strong><em>+3.4%</em></article>
-<article class='card'><span>Lineage Coverage</span><strong>94%</strong><em>+5.0%</em></article>
-                </div>
-                <div class="mini-grid">
-                  <article class='mini-card'><span>Project Type</span><strong>ML</strong></article><article class='mini-card'><span>Domain</span><strong>Lending ML Platform</strong></article><article class='mini-card'><span>Application</span><strong>Signal Watchtower</strong></article><article class='mini-card'><span>Deployment</span><strong>Docker + CI</strong></article>
-                </div>
-              </div>
-            </section>
-            <section class="app-grid">
-              <article class="panel module js-module span-normal">
-          <div class="module-header">
-            <span>Lending 01</span>
-            <h2>Feature Pack Score</h2>
-            <p>Score a proposed feature pack for lending model readiness.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;features&quot;: {
-    &quot;application_tables&quot;: 6,
-    &quot;transaction_history_months&quot;: 24,
-    &quot;bureau_sources&quot;: 3,
-    &quot;segment&quot;: &quot;thin_file&quot;
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/score" data-input-mode="json">Score Pack</button>
-          </div>
-          <pre class="js-output">Feature pack score appears here.</pre>
-        </article>
-<article class="panel module js-module span-wide">
-          <div class="module-header">
-            <span>Lending 02</span>
-            <h2>Iteration Delta Review</h2>
-            <p>Compare the new feature pack against the previous lending baseline.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;metrics&quot;: {
-    &quot;feature_generation_hours&quot;: 5.3,
-    &quot;model_lift&quot;: 11.0,
-    &quot;lineage_coverage&quot;: 94.0
-  },
-  &quot;baseline&quot;: {
-    &quot;feature_generation_hours&quot;: 7.5,
-    &quot;model_lift&quot;: 7.6,
-    &quot;lineage_coverage&quot;: 89.0
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/analyze" data-input-mode="json">Review Lift</button>
-          </div>
-          <pre class="js-output">Iteration delta appears here.</pre>
-        </article>
-<article class="panel module js-module span-normal">
-          <div class="module-header">
-            <span>Lending 03</span>
-            <h2>Challenger Memo</h2>
-            <p>Draft the note for approving the next lending model challenger feature set.</p>
-          </div>
-          <textarea class="js-input">{
-  &quot;prompt&quot;: &quot;Write the challenger feature approval memo for a thin-file lending segment.&quot;,
-  &quot;features&quot;: {
-    &quot;segment&quot;: &quot;thin_file&quot;,
-    &quot;bureau_sources&quot;: 3
-  },
-  &quot;metrics&quot;: {
-    &quot;model_lift&quot;: 0.11,
-    &quot;lineage_coverage&quot;: 0.94
-  }
-}</textarea>
-          <div class="button-row">
-            <button class="js-run" data-endpoint="/recommend" data-input-mode="json">Draft Memo</button>
-          </div>
-          <pre class="js-output">Challenger memo appears here.</pre>
-        </article>
-            </section>
-            <footer class="footer">
-              <span>Lending ML Platform • ML • Signal Watchtower</span>
-              <span>featuretools-automated-feature-factory</span>
-            </footer>
-          </div>
-          <script id="bootstrap-data" type="application/json">{"project": {"slug": "featuretools-automated-feature-factory", "title": "Lending Feature Engineering Factory", "project_type": "ml", "domain": "Lending ML Platform", "summary": "Automate feature creation from applications, transactions, and bureau signals for faster risk model iteration in lending.", "tags": ["lending", "feature-engineering", "credit-risk", "ml-platform"]}, "app_archetype": "watchtower", "ui_profile": {"layout": "board", "surface": "slate", "font_stack": "\"Avenir Next\", \"Segoe UI\", sans-serif", "radius": 25, "shadow": 57, "eyebrow_style": "solid", "module_columns": 2, "hero_align": "left", "headline_mode": "tall"}, "app_modules": [{"label": "Lending 01", "title": "Feature Pack Score", "description": "Score a proposed feature pack for lending model readiness.", "endpoint": "/score", "input_mode": "json", "cta": "Score Pack", "prefill": "{\n  \"features\": {\n    \"application_tables\": 6,\n    \"transaction_history_months\": 24,\n    \"bureau_sources\": 3,\n    \"segment\": \"thin_file\"\n  }\n}", "hint": "Feature pack score appears here.", "span": "normal"}, {"label": "Lending 02", "title": "Iteration Delta Review", "description": "Compare the new feature pack against the previous lending baseline.", "endpoint": "/analyze", "input_mode": "json", "cta": "Review Lift", "prefill": "{\n  \"metrics\": {\n    \"feature_generation_hours\": 5.3,\n    \"model_lift\": 11.0,\n    \"lineage_coverage\": 94.0\n  },\n  \"baseline\": {\n    \"feature_generation_hours\": 7.5,\n    \"model_lift\": 7.6,\n    \"lineage_coverage\": 89.0\n  }\n}", "hint": "Iteration delta appears here.", "span": "wide"}, {"label": "Lending 03", "title": "Challenger Memo", "description": "Draft the note for approving the next lending model challenger feature set.", "endpoint": "/recommend", "input_mode": "json", "cta": "Draft Memo", "prefill": "{\n  \"prompt\": \"Write the challenger feature approval memo for a thin-file lending segment.\",\n  \"features\": {\n    \"segment\": \"thin_file\",\n    \"bureau_sources\": 3\n  },\n  \"metrics\": {\n    \"model_lift\": 0.11,\n    \"lineage_coverage\": 0.94\n  }\n}", "hint": "Challenger memo appears here.", "span": "normal"}], "sample_features": {"application_tables": 6, "transaction_history_months": 24, "bureau_sources": 3, "feature_lineage_required": true, "segment": "thin_file"}, "sample_metrics": {"feature_generation_hours": 5.3, "model_lift": 0.11, "lineage_coverage": 0.94, "iteration_cycle_days": 9.0}, "knowledge_base": ["User: credit risk teams iterating on lending models.", "Primary pain: building and governing lending features is repetitive and slow.", "Decision output: approve new feature sets for challenger models.", "Business impact: faster modeling cycles and better risk discrimination."], "dashboard_metrics": [{"label": "Feature Cycle", "value": "5.3h", "delta": "-2.2h"}, {"label": "Model Lift", "value": "11%", "delta": "+3.4%"}, {"label": "Lineage Coverage", "value": "94%", "delta": "+5.0%"}]}</script>
-          <script src="./app.js"></script>
-        </body>
-        </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lending Feature Engineering Factory Landing</title>
+  <link rel="stylesheet" href="landing.css" />
+</head>
+<body>
+  <div class="scene" id="scene">
+    <div class="backdrop"></div>
+    <main class="deck">
+      <section class="hero-card glass">
+        <div>
+          <span class="eyebrow">ML platform engineering</span>
+          <h1>Lending Feature Engineering Factory</h1>
+          <p>Bring platform capabilities closer to a real operating model with governance and visibility.</p>
+        </div>
+        <nav class="cta-stack">
+          <a class="cta primary" href="https://r-behera.github.io/featuretools-automated-feature-factory/">GitHub Pages</a>
+          <a class="cta" href="https://github.com/R-behera/featuretools-automated-feature-factory">Repository</a>
+        </nav>
+      </section>
+      <section class="orbit-grid">
+        <div class="glass panel large">
+          <h2>Why it feels product-grade</h2>
+          <ul><li>Production-grade app scaffold with API, CI, tests, Docker, and GitHub Pages landing.</li><li>3D landing surface designed for GitHub Pages and recruiter-friendly storytelling.</li><li>App backend structured for local or container deployment without changing the product narrative.</li></ul>
+        </div>
+        <div id="cards" class="card-stack"></div>
+      </section>
+      <section class="metrics-row" id="metrics"></section>
+    </main>
+  </div>
+  <script>window.PROJECT_MANIFEST = {"slug": "featuretools-automated-feature-factory", "title": "Lending Feature Engineering Factory", "summary": "![Demo Screenshot](demo/screenshot.png)", "domain": "ML platform engineering", "audience": "ML platform lead", "promise": "Bring platform capabilities closer to a real operating model with governance and visibility.", "hero": ["Production-grade app scaffold with API, CI, tests, Docker, and GitHub Pages landing.", "3D landing surface designed for GitHub Pages and recruiter-friendly storytelling.", "App backend structured for local or container deployment without changing the product narrative."], "kpis": [{"label": "Workflow clarity", "value": "83%", "note": "Operator actions mapped to product stages"}, {"label": "Deployment posture", "value": "API + Docker", "note": "Local and containerized startup paths"}, {"label": "Presentation layer", "value": "3D Pages ready", "note": "Static GitHub landing page included"}], "stages": ["ingest", "validate", "analyze", "decide", "monitor"], "cards": [{"title": "Operator cockpit", "body": "One-screen surface for the ML platform lead to understand what matters first."}, {"title": "API contract", "body": "Structured endpoints for health, manifest, readiness, and showcase data."}, {"title": "Deployment path", "body": "Repository includes Docker, Compose, CI workflow, and a Pages-ready landing surface."}], "scene": "glass-atlas", "theme": {"bg": "#10070a", "surface": "#1b1116", "ink": "#fff2ec", "muted": "#c7a49b", "accent": "#ff8b61", "accent2": "#ffd166"}, "pages_url": "https://r-behera.github.io/featuretools-automated-feature-factory/", "api_examples": {"health": {"status": "ok", "project": "featuretools-automated-feature-factory"}, "readiness": {"api": "ready", "landing_page": "docs/index.html", "container": "Dockerfile present"}, "signals": [{"name": "Decision coverage", "status": "strong", "detail": "App and landing narrative aligned"}, {"name": "Operator context", "status": "strong", "detail": "Primary user anchored as ML platform lead"}, {"name": "Delivery path", "status": "ready", "detail": "Pages + containerized app scaffold generated"}]}};</script>
+  <script src="landing.js"></script>
+</body>
+</html>
